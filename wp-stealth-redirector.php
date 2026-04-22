@@ -3,7 +3,7 @@
  * Plugin Name: WP Stealth Redirector
  * Description: Professional link encryption with customizable bridge page.
  * Version: 1.2
- * Author: Your Name
+ * Author: CasperdotID
  */
 
 if (!defined('ABSPATH')) exit;
